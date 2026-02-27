@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gramvikash - Crop Doctor</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+<header>
+    <h1>🌾 Gramvikash - Crop Doctor</h1>
+    <p>AI Powered Crop Disease Detection</p>
+</header>
+
+<div class="container">
+
+    <!-- Crop Selection -->
+    <label for="cropType"><b>Select Crop:</b></label>
+    <select id="cropType">
+        <option value="Tomato">Tomato</option>
+        <option value="Rice">Rice</option>
+        <option value="Cotton">Cotton</option>
+    </select>
+
+    <br><br>
+
+    <!-- Image Upload -->
+    <label for="imageUpload"><b>Upload Crop Image:</b></label>
+    <input type="file" id="imageUpload">
+
+    <br><br>
+
+    <!-- Analyze Button -->
+    <button onclick="predictDisease()">Analyze Crop</button>
+
+    <br><br>
+
+    <!-- Voice Button -->
+    <button onclick="startVoice()">🎤 Speak Problem</button>
+
+    <br><br>
+
+    <!-- Result Section -->
+    <div id="result" style="margin-top:20px; font-size:18px;"></div>
+
+</div>
+
+<!-- Link JS File -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
